@@ -1,0 +1,4 @@
+# Phase A Basics
+numpy
+scipy
+pytest
